@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+  <title>Phantom PC Builder</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Phantom PC Builder</h1>
+
+    <label>CPU:</label>
+    <select id="cpuSelect"></select>
+
+    <label>Motherboard:</label>
+    <select id="mbSelect"></select>
+
+    <label>RAM:</label>
+    <select id="ramSelect"></select>
+
+    <label>GPU:</label>
+    <select id="gpuSelect"></select>
+
+    <label>PSU:</label>
+    <select id="psuSelect"></select>
+
+    <label>Case:</label>
+    <select id="caseSelect"></select>
+
+    <button onclick="checkBuild()">Check Compatibility</button>
+
+   <div id="result"></div>
+
+  </div>
+
+  <script src="js/parts.js"></script>
+  <script src="js/logic.js"></script>
+<script src="js/bottleneck.js"></script>
+
+</body>
